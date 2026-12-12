@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
+<rect width="1200" height="190" rx="18" fill="#F1F0EA"/>
+<path d="M0 183 H1200" stroke="#526B18" stroke-width="7"/>
+<text x="48" y="48" fill="#526B18" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">CORE TOOLKIT</text>
+<text x="48" y="107" fill="#101820" font-family="Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">Python  ·  TypeScript  ·  React  ·  Next.js  ·  FastAPI  ·  TensorFlow  ·  OpenCV  ·  SQL</text>
+<text x="50" y="156" fill="#101820" opacity=".68" font-family="Arial, sans-serif" font-size="19">NumPy  /  Pandas  /  Scikit-learn  /  Node.js  /  MongoDB  /  Firebase  /  C++</text>
+<circle cx="1125" cy="55" r="12" fill="#526B18"/>
+<circle cx="1125" cy="55" r="27" fill="none" stroke="#526B18" opacity=".35"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120">
+<rect width="1200" height="120" rx="18" fill="#F1F0EA"/>
+<path d="M0 113 H1200" stroke="#526B18" stroke-width="7"/>
+
+<text x="48" y="72" fill="#101820" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-1">01 / Selected work</text>
+<text x="50" y="86" fill="#101820" opacity=".68" font-family="Arial, sans-serif" font-size="19">Projects built to solve real problems</text>
+<circle cx="1125" cy="55" r="12" fill="#526B18"/>
+<circle cx="1125" cy="55" r="27" fill="none" stroke="#526B18" opacity=".35"/>
+</svg>

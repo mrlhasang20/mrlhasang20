@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+<rect width="520" height="300" rx="16" fill="#F1F0EA"/>
+<rect x="24" y="24" width="42" height="5" rx="2" fill="#526B18"/>
+<text x="24" y="82" fill="#101820" font-family="Arial,sans-serif" font-size="29" font-weight="700">College Review Nepal</text>
+<foreignObject x="24" y="105" width="470" height="105"><div xmlns="http://www.w3.org/1999/xhtml" style="font:17px Arial,sans-serif;line-height:1.45;color:#101820;opacity:.78">Anonymous reviews, college comparisons and student discussions. 150+ users; 100K+ social views in two months.</div></foreignObject>
+<text x="24" y="260" fill="#526B18" font-family="Arial,sans-serif" font-size="15" font-weight="700">NEXT.JS  /  TYPESCRIPT  /  MONGODB</text>
+<path d="M24 278 H496" stroke="#101820" opacity=".16"/>
+</svg>
