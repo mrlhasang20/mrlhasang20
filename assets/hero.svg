@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
-<rect width="1200" height="300" rx="18" fill="#101820"/>
-<path d="M0 293 H1200" stroke="#D5FF3F" stroke-width="7"/>
-<text x="48" y="48" fill="#D5FF3F" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="3">LHASANG T. LAMA</text>
-<text x="48" y="162" fill="#F4F2ED" font-family="Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1">I build intelligent systems.</text>
-<text x="50" y="266" fill="#F4F2ED" opacity=".68" font-family="Arial, sans-serif" font-size="19">AI ENGINEERING  /  DATA  /  FULL-STACK SOFTWARE</text>
-<circle cx="1125" cy="55" r="12" fill="#D5FF3F"/>
-<circle cx="1125" cy="55" r="27" fill="none" stroke="#D5FF3F" opacity=".35"/>
-</svg>
