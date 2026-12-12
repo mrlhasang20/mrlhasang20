@@ -1,0 +1,3 @@
+Upload README.md and the complete assets/ folder to the root of the special GitHub profile repository: mrlhasang18/mrlhasang18.
+Keep the assets/light and assets/dark folder structure intact. Then commit the changes.
+The portfolio/project links and claims were based on lhasanglama.com.np as reviewed on 12 Dec 2026. Check any links that you want to point to a specific demo before publishing.
